@@ -130,9 +130,6 @@ const SUCCESS_STORIES = [
     name: "Stephine Moseti",
     achievement: "Diploma in Social Work",
     story: "Stephine studied at the East African Institute, attaining her Diploma in Social Work in 2018.",
-    // This source photo is a closer/tighter portrait than the others, so the
-    // shared default crop pushed the top of the head out of frame. Biasing
-    // further toward the top (a smaller y%) keeps the whole head visible.
     objectPosition: "center 8%",
   },
   {
@@ -158,6 +155,12 @@ const SUCCESS_STORIES = [
     name: "Brian Japheth",
     achievement: "Certificate in Electrical Engineering",
     story: "Mwangi studied at Nairobi National Polytechnic, attaining his Certificate in Electrical Engineering in 2026",
+  },
+  {
+    photo: "/img_31.jepg",
+    name: "Marion",
+    achievement: "Diploma in Land Survey",
+    story: "Marion studied at the Kenya Institute of Survey and Mapping, attaining her Diploma in Landing Survey in 2026",
   },
 ];
 

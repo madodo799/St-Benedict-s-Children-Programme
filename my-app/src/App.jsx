@@ -158,7 +158,7 @@ const SUCCESS_STORIES = [
   },
   {
     photo: "/img_31.jpeg",
-    name: "Marion",
+    name: "Marion Ayuma Opiyo",
     achievement: "Diploma in Land Survey",
     story: "Marion studied at the Kenya Institute of Survey and Mapping, attaining her Diploma in Landing Survey in 2026",
   },

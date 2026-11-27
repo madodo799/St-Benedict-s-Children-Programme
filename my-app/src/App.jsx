@@ -157,7 +157,7 @@ const SUCCESS_STORIES = [
     story: "Mwangi studied at Nairobi National Polytechnic, attaining his Certificate in Electrical Engineering in 2026",
   },
   {
-    photo: "/img_31.jepg",
+    photo: "/img_31.jpeg",
     name: "Marion",
     achievement: "Diploma in Land Survey",
     story: "Marion studied at the Kenya Institute of Survey and Mapping, attaining her Diploma in Landing Survey in 2026",

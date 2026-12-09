@@ -162,6 +162,12 @@ const SUCCESS_STORIES = [
     achievement: "Diploma in Land Survey",
     story: "Marion studied at the Kenya Institute of Survey and Mapping, attaining her Diploma in Landing Survey in 2026",
   },
+   {
+    photo: "/img_32.jpeg",
+    name: "Sharon Atabo",
+    achievement: "Degree in Computer Science",
+    story: "Marion studied at the Mount Kenya University, attaining her Degree in Computer Science",
+  },
 ];
 
 const GALLERY_IMAGES = [
